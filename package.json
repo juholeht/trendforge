@@ -1,0 +1,22 @@
+{
+  "name": "trendforge",
+  "version": "0.1.0",
+  "description": "Viral Slideshow Factory — extract viral formats, adapt to niches, render PNG slides",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "scout": "tsx src/index.ts scout",
+    "generate": "tsx src/index.ts generate",
+    "preview": "tsx src/index.ts preview"
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "tsx": "^4.19.0",
+    "vitest": "^3.1.0",
+    "@types/node": "^22.15.0"
+  }
+}
